@@ -1,0 +1,21 @@
+{
+  "addIssueAction": "Добавить действие для задачи",
+  "addMrAction": "Добавить действие для запроса на слияние",
+  "authenticationMethod": "Способ аутентификации",
+  "chooseAWorkspacePatTheLocal": "Выберите личный токен рабочей области, локальный вход через glab или токен из окружения. Данные для glab и окружения должны быть доступны серверу Kandev.",
+  "connectAGitlabAccountSoKandev": "Подключите GitLab, чтобы Kandev мог открывать запросы на слияние, читать обсуждения проверки, отвечать на них и отмечать их решёнными.",
+  "issueWatches": "Отслеживание задач GitLab",
+  "issues": "Задачи",
+  "mergeRequestReviewWatches": "Отслеживание запросов на проверку",
+  "mergeRequests": "Запросы на слияние",
+  "newWatch": "Новое правило отслеживания",
+  "pollGitlabForMergeRequestsAwaiting": "Проверять запросы на слияние, ожидающие проверки, и создавать по одной задаче на каждое новое совпадение.",
+  "pollGitlabIssuesAndCreateOne": "Проверять задачи GitLab и создавать по одной задаче Kandev на каждое новое совпадение.",
+  "quickActions": "Быстрые действия",
+  "refresh": "Обновить",
+  "resetQuickActionsToDefaults": "Восстановить быстрые действия по умолчанию",
+  "showToken": "Показать токен",
+  "taskPromptsShownOnTheGitlab": "Промпты задач, которые отображаются на странице GitLab для запросов на слияние и задач.",
+  "titleIssues": "Задачи",
+  "titleMergeRequests": "Запросы на слияние"
+}

@@ -1,0 +1,18 @@
+{
+  "addPreset": "Добавить шаблон",
+  "authenticationMethod": "Способ аутентификации",
+  "connectThisWorkspaceToAtlassianCloud": "Подключите рабочую область к Atlassian Cloud или к своему серверу Jira Server / Data Center. Учётные данные этой области хранятся на сервере в зашифрованном виде.",
+  "createATokenAt": "Создайте токен на <2>{{url}}</2>.",
+  "defaultProjectKeyOptional": "Ключ проекта по умолчанию (необязательно)",
+  "editPrompt": "Изменить промпт",
+  "email": "Электронная почта",
+  "instanceType": "Тип экземпляра",
+  "jiraIntegration": "Интеграция с Jira",
+  "jiraWatchersDescription": "Проверять запрос JQL и создавать задачу Kandev для каждого нового совпадения.",
+  "newWatcher": "Новое правило отслеживания",
+  "pasteATokenToTestTheConnection": "Вставьте токен, чтобы проверить подключение",
+  "siteUrl": "Адрес сайта",
+  "sitesHostedAt": "Сайты размещены на {{domain}}.",
+  "taskPresets": "Шаблоны задач",
+  "taskPresetsDescription": "Промпты на странице {{route}} при создании задачи из заявки Jira."
+}

@@ -1,0 +1,11 @@
+{
+  "createPersonalApiKeyAt": "Создайте личный ключ API на",
+  "defaultTeamOptional": "Команда по умолчанию (необязательно)",
+  "linearIntegration": "Интеграция с Linear",
+  "linearIntegrationDescription": "Подключите эту рабочую область к Linear с помощью личного ключа API. Учётные данные области хранятся на сервере в зашифрованном виде.",
+  "linearWatchers": "Правила отслеживания Linear",
+  "linearWatchersDescription": "Проверять фильтр Linear и создавать задачу Kandev для каждого нового совпадения.",
+  "newWatcher": "Новое правило отслеживания",
+  "noDefault": "Без значения по умолчанию",
+  "pasteAnApiKeyToTest": "Вставьте ключ API, чтобы проверить подключение"
+}

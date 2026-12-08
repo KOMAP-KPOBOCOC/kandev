@@ -1,0 +1,15 @@
+{
+  "activeCanvases": "Активные веб-приложения",
+  "archivedCanvases": "Архив веб-приложений",
+  "canvas": "Веб-приложение",
+  "canvases": "Веб-приложения",
+  "createCanvas": "Создать веб-приложение",
+  "loadingCanvases": "Загрузка веб-приложений…",
+  "noWorkspaceCanvases": "В рабочей области пока нет веб-приложений.",
+  "openWorkspaceSettings": "Настройки веб-приложений",
+  "refresh": "Обновить",
+  "renameCanvas": "Переименовать веб-приложение",
+  "setUpCanvas": "Создать веб-приложение",
+  "workspaceCanvases": "Веб-приложения рабочей области",
+  "workspaceCanvasesDescription": "Управляйте веб-приложениями, доступными в рабочей области «{{workspace}}»."
+}

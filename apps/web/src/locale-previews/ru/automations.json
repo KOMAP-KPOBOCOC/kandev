@@ -1,0 +1,10 @@
+{
+  "automations": "Автоматизации",
+  "exportZip": "Экспортировать",
+  "importAutomations": "Импортировать YAML",
+  "listDescription": "Создавайте правила для автоматического запуска задач агентов.",
+  "newAutomation": "Новая автоматизация",
+  "openAutomations": "Открыть автоматизации",
+  "refresh": "Обновить",
+  "setUpAnAutomation": "Настроить автоматизацию"
+}
