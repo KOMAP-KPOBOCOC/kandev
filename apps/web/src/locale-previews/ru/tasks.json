@@ -1,0 +1,8 @@
+{
+  "groupByNone": "Без группировки",
+  "groupByRepository": "Репозиторий",
+  "groupByWorkflow": "Рабочий процесс",
+  "groupByWorkflowStep": "Этап рабочего процесса",
+  "openInAdvancedView": "Открыть в расширенном виде",
+  "openInOfficeView": "Открыть в офисе"
+}

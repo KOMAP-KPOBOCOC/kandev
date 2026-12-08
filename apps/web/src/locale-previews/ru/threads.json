@@ -1,0 +1,16 @@
+{
+  "filterBlocked": "Заблокировано",
+  "filterPriority": "Приоритет",
+  "filterWorkflow": "Рабочий процесс",
+  "filters": "Фильтры",
+  "newView": "Новый вид",
+  "newViewNumbered": "Новый вид {{suffix}}",
+  "openInThreads": "Открыть в переписке",
+  "retrySessionList": "Повторить",
+  "searchTasks": "Поиск задач",
+  "sortPriority": "Приоритет",
+  "sortWorkflow": "Рабочий процесс",
+  "statusCancelled": "Отменено",
+  "statusCompleted": "Завершено",
+  "statusFailed": "Ошибка"
+}

@@ -1,0 +1,12 @@
+{
+  "addRepository": "Добавить репозиторий",
+  "agentProfile": "Профиль агента",
+  "configurationChatTab": "Чат настройки",
+  "delete": "Удалить",
+  "newChatTab": "Новый чат",
+  "newQuickChat": "Новый быстрый чат",
+  "openQuickChatCreation": "Открыть чат",
+  "repositories": "Репозитории",
+  "resizeQuickChatFromLeft": "Изменить ширину быстрого чата за левый край",
+  "resizeQuickChatFromRight": "Изменить ширину быстрого чата за правый край"
+}
